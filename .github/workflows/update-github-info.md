@@ -14,6 +14,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[mona] "
@@ -34,8 +35,9 @@ You are tasked with updating GitHub information from the latest blog posts and c
 2. **Fetch latest GitHub information**:
    - Web fetch: https://github.blog/latest/
    - Web fetch: https://github.blog/changelog/
+   - Web fetch: https://awesome-copilot.github.com/workflows/
 
-3. **Update content**: Merge the fetched information and update `site/content/github-info.md` with the latest GitHub news and changelog entries. Include source context when content comes from the GitHub Blog or GitHub Changelog.
+3. **Update content**: Merge the fetched information and update `site/content/github-info.md` with the latest GitHub news, changelog entries, and Awesome Copilot workflows. Include source context for each source.
 
 4. **Create pull request**: Open a pull request with your changes for Mona to review. Use a pull request title that mentions Mona or GitHub Info. Use the safe-outputs feature to propose changes without writing directly to main.
 
