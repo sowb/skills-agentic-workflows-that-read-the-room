@@ -16,6 +16,7 @@ engine: copilot-sdk
 
 tools:
   edit: true
+  web-fetch: true
 
 network:
   allowed:
@@ -45,6 +46,7 @@ You are tasked with updating GitHub information from the latest blog posts and c
 
 ### Notes
 
+- Do not compile this workflow. Only update the markdown file.
 - Use web-fetch to read external public guidance from github.blog
 - Use GitHub repository API tools to read repository guidance or reference files instead of terminal/CLI commands
 - Ensure all changes are properly formatted and consistent with existing content
